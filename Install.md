@@ -1,7 +1,5 @@
-# Vy installation
-
-  * [Linux](#linux)
-  * [Windows](#windows)
+* [Linux](#linux)
+* [Windows](#windows)
 
 ## Linux
 
