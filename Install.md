@@ -1,1 +1,5 @@
-Vy installation
+# Vy installation
+
+## Linux
+
+## Windows
