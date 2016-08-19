@@ -1,4 +1,4 @@
-      * [Basic movements](#basic-movements)
+* [Basic movements](#basic-movements)
       * [Opening files](#opening-files)
       * [Saving file changes](#saving-file-changes)
       * [Save as dialog window](#save-as-dialog-window)
