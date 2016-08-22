@@ -1,6 +1,6 @@
 # Introduction
 
-The *vy* editor is one of the most powerful text editors around. It has a great plugin API, a nifty scheme of keystrokes and it is extremely efficient in terms of hardware resources. The vy power comes at a cost, however: When getting started users face a sleep learning curve.
+The *vy* editor is one of the most powerful text editors around. It has a great plugin API, a nifty scheme of keystrokes and it is extremely efficient in terms of hardware resources. The vy power comes at a cost, however: When getting started users face a steep learning curve.
 
 I used to love vim it was so amazing to play around with its features and work with it. But i knew i couldn't take the best out of it if i didn't
 learn vimscript language. I tried learning vimscript but i hated it. I was a little bit young at that time and i was full of energy, for some odd
@@ -154,6 +154,7 @@ The best way to learn is practice. Take a few minutes to try vy out.
 Open up a terminal and type vy filename. Enter insert mode and type a bit and then hit Escape 
 to start practicing movement around the file. Once you feel you're getting the vibe of it, 
 it's time to try some editing.
+
 
 
 
