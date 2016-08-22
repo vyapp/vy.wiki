@@ -1,3 +1,5 @@
+# Intro
+
 The *vy* editor is one of the most powerful text editors around. It has a great plugin API, a nifty scheme of keystrokes and it is extremely efficient in terms of hardware resources. The vy power comes at a cost, however: When getting started users face a sleep learning curve.
 
 I used to love vim it was so amazing to play around with its features and work with it. But i knew i couldn't take the best out of it if i didn't
@@ -13,6 +15,60 @@ only when you need to add or change some text. There are other auxiliary modes l
 I love vy for the same reason i loved vim and hated emacs, vy is much more healthy than emacs because the basic set of keystrokes
 is more handy. No need for many modifiers, if there is need for modifiers then they were chosen carefully.
 
+# How to read this book?
 
+This book goes through all standard cases of using vy as an editor/ide. It describes some possible
+scenaries in which the keycommands are useful as well as explain step by step how to use the keycommands.
 
+This book should work as a complete introduction and a reference for vy editor. It covers all cases from
+keystrokes to implementing new plugins. 
+
+# What is a modal editor?
+
+A modal editor is an editor that can be in different states. It performs different actions
+from each state it is in. When vy is NORMAL mode and you press:
+
+    <Key-j> 
+
+it will make the cursor jump one line down. When it is in INSERT mode and you press:
+
+    <Key-j> 
+
+it will merely insert the character 'j' at the cursor position.
+
+The vy editor permits the implementation of new modes, it means that there could exist modes for
+programming languages, filemanagers etc.
+
+# What is a keycommand?
+
+Along this intro i'll use some terms like keycommands, AreaVi instances. A keycommand is a mapping 
+between a keystroke event and a python function. When a key that generates an event is pressed and 
+such an event is mapped to a function then a keycommand is performed.
+
+A keycommand happens when there is a handle mapped to an event like:
+    
+    <Key-i>
+
+It means when you press 'i' in a given mode, vy will call a handle mapped to that event that corresponds to the
+mode in which vy is in.
+
+It is possible to have multiple AreaVi instances that are in different modes. The mode statusbar field
+shows in which mode the AreaVi instance that has focus is in.
+
+An AreaVi instance is a class instance of the Tkinter Text widget from which AreaVi inherits from.
+AreaVi implements new features that turn the Text widget more powerful.
+
+Consider the following keycommand below:
+
+    <Control-h>
+
+In order to execute the code mapped to that event one would keep the Control key pressed
+then press the key 'h'.
+
+Consider now:
+
+    <Control-H>
+
+What does it mean? It means that to perform the keycommand above then one would keep the key Control pressed
+then press 'H'.
 
