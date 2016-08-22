@@ -1,5 +1,3 @@
-# Basic Selection
-
 There some ways to perform selection in vy, these are the most basic ones. Some of them have a little
 bit of logic behind like the ones for selecting from the cursor to the beginning/end of line/text.
 
@@ -53,5 +51,7 @@ In NORMAL mode press:
 Basically, switch to NORMAL mode then press:
 
     <Control-2>
+
+
 
 

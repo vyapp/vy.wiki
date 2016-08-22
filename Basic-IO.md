@@ -1,5 +1,3 @@
-# Basic I/O
-
 ### Opening files
 
 There is a way to open a file dialog window to pick a file. For such switch to NORMAL
@@ -29,4 +27,5 @@ Then press:
     <Control-s>
 
 In case of failure or success a msg would appear on the statusbar.
+
 
