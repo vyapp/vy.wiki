@@ -100,5 +100,61 @@ The NORMAL mode is where most basic functinonalities are implemented in. This mo
 like opening files, saving files, making the cursor jump to positions, searching pattern of text, replacing ranges
 of text etc.
 
+# Basic features
+
+The first thing you will want to learn is how to move around a file. 
+When you're in NORMAL mode, you will want to remember the following keys and what they do:
+
+
+Move the cursor one character to the left.
+
+    <Key-h>
+
+Move the cursor down one line.
+
+    <Key-j>
+
+Move the cursor up one line.
+
+    <Key-k>
+
+Move the cursor one character to the right.
+
+    <Key-l>
+
+Move the cursor to the beginning of the line.
+
+    <Key-o>
+
+Move the cursor to the end of the line.
+
+    <Key-p>
+
+Move forward one word.
+
+    <Key-bracketright>
+
+Move backward one word.
+
+    <Key-braceright>
+
+Move to the end of the file.
+
+    <Key-2>
+
+Move to the beginning of the file.
+
+    <Key-1>
+
+Move to the last edit.
+
+    <Key-minus>
+
+The best way to learn is practice. Take a few minutes to try vy out. 
+Open up a terminal and type vy filename. Enter insert mode and type a bit and then hit Escape 
+to start practicing movement around the file. Once you feel you're getting the vibe of it, 
+it's time to try some editing.
+
+
 
 
