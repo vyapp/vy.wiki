@@ -1,4 +1,4 @@
-# Intro
+# Introduction
 
 The *vy* editor is one of the most powerful text editors around. It has a great plugin API, a nifty scheme of keystrokes and it is extremely efficient in terms of hardware resources. The vy power comes at a cost, however: When getting started users face a sleep learning curve.
 
@@ -71,4 +71,34 @@ Consider now:
 
 What does it mean? It means that to perform the keycommand above then one would keep the key Control pressed
 then press 'H'.
+
+# The statusbar
+
+The vy statusbar has fields to show messages, display the mode in which vy is in, show cursor line and column.
+Some keycommands display messages to inform the user of the success of an operation.
+
+
+# First steps
+
+Once vy is installed then open a terminal then type.
+
+    vy
+
+That is enough to have vy running.
+
+The basic two modes of vy are NORMAL and INSERT. The NORMAL mode is in which vy starts. The INSERT mode is used
+to insert data in the AreaVi instance. In order to switch to INSERT mode from NORMAL mode you press: 
+
+    <Key-i>
+
+The statusbar mode field shows in which mode vy is in. Once you change to INSERT mode by pressing <Key-i> in NORMAL mode
+it would appear on the statusbar mode field: INSERT. You can switch back to NORMAL mode by pressing:
+
+    <Escape>
+
+The NORMAL mode is where most basic functinonalities are implemented in. This mode offers all kind of handy keycommands
+like opening files, saving files, making the cursor jump to positions, searching pattern of text, replacing ranges
+of text etc.
+
+
 
