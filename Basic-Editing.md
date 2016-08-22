@@ -1,35 +1,3 @@
-# Basic I/O
-
-### Opening files
-
-There is a way to open a file dialog window to pick a file. For such switch to NORMAL
-by pressing:
-
-    <Escape>
-
-Then press:
-
-    <Control-d>
-
-It will open a file dialog window in which you can select a file to be edited.
-
-### Saving file changes
-
-There is a handy keycommand to save file changes. Open an existing file, switch to INSERT
-mode by pressing:
-
-    <Key-i>
-
-Insert some lines. Switch to NORMAL mode by pressing:
-
-    <Escape>
-
-Then press:
-
-    <Control-s>
-
-In case of failure or success a msg would appear on the statusbar.
-
 # Blank line insertion
 
 There are other ways of switching to INSERT mode, these are handy sometimes.
@@ -53,29 +21,138 @@ Put the cursor over a line then press:
 
 It will insert a blank line below the cursor line then put vy in INSERT mode.
 
-# Basic Selection
+# Operating on selections
 
-### Toggle line selection
+In vy, for simplicity and speed, there is no visual mode for selecting text, it is all
+done on NORMAL mode mostly. In this way, the keycommands to perform operations on selected text
+are implemented in NORMAL mode mostly.
 
-Sometimes one is interested to copy just the line which the cursor is on. This keycommand
-selects the line.
+### Copy selected text
 
-Switch to NORMAL mode then put the cursor over a line then press:
+The keycommand to copy text to the clipboard is:
+
+    <Key-y>
+
+in NORMAL mode. In order to have text copied to the clipboard it is needed
+to select some text. You can do it in so many different ways with vy.
+
+Open a file then switch to NORMAL mode. Place the cursor over a line
+then press the key below to select the entire line:
 
     <Key-f>
 
-If you press the same keystroke then the line will be unselected.
+Then press:
 
-### Select a word
+    <Key-y>
 
-It is possible to select a word when the cursor is on by pressing:
+The line will be copied to the clipboard.
+
+### Delete selected text
+
+There is a keycommand that deletes all selected text. Switch to NORMAL mode,
+place the cursor over a line then press the keycommand below to select the line:
+
+    <Key-f>
+
+Move the cursor around then select some other lines.
+Now, press:
+
+    <Key-d>
+
+You will notice all the selected text was deleted.
+
+### Delete a char
+
+I don't use this command very much but its useful sometimes.
+Switch to NORMAL mode, then place the cursor over a character.
+
+Now, try to press a few times the keycommand:
+
+    <Key-z>
 
 
-    <Key-bracketleft>
+### Delete a line
 
-That is '['. This is very handy sometimes.
+I use this one a lot. Switch to NORMAL mode then place the cursor at a given line, then press:
+
+    <Key-x>
+
+It will delete the line.
 
 
+### Paste text one line up
 
+In order to better understand how to paste text one line up, place the cursor at a given line
+then select it by pressing the keycommand below in NORMAL mode:
+
+    <Key-f>
+
+Then copy the line with.
+
+    <Key-y>
+
+Place the cursor one line down from where to paste the text then press:
+
+    <Key-e>
+
+That will paste the copied text at the beginning of the line above the cursor.
+
+
+### Paste text one line down
+
+Switch to NORMAL mode, place the cursor in the middle of a line then press:
+
+    <Control-P>
+
+The above keycommand will select a range of the line from the cursor position 
+to the end of the line.
+
+Then copy the selected text by pressing:
+
+    <Key-y>
+
+Now that there is text in the clipboard, press:
+
+    <Key-r>
+
+It will paste the selected range of the line at the beginning of the next line.
+
+
+### Paste text in the cursor position
+
+Switch to NORMAL mode, place the cursor in the middle of a line then press the below command 
+to copy a range of text from the cursor position to the end of line:
+
+    <Control-o>
+
+Press the keycommand below to copy the selected text to the clipboard:
+
+    <Key-y>
+
+Then move the cursor to a given position then press:
+
+    <Key-t>
+
+It will paste the copied text in the cursor position.
+
+# Fixing mistakes
+
+Sometimes it may happen of some operation being performed over text that shouldn't be done at all. 
+The following keycommands are used to fix mistakes of this type.
+
+### Undo 
+
+After some keycommand is performed you can undo the text changes by pressing in NORMAL mode the 
+keycommand below:
+
+    <Key-comma>
+
+### Redo
+
+Consider the situation that you have performed some keycommands then decided to undo the
+text operations but you notice you just were mistaken when undoing the text operations. What would you do?
+Well, i would press in NORMAL mode the following keycommand below:
+
+    <Key-period>
 
 
