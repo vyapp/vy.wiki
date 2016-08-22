@@ -34,7 +34,7 @@ In case of failure or success a msg would appear on the statusbar.
 
 There are other ways of switching to INSERT mode, these are handy sometimes.
 
-# Insert a blank line up
+### Insert a blank line up
 
 This command works in NORMAL mode, it inserts a blank line above the cursor position
 then puts vy in INSERT mode. 
@@ -44,7 +44,7 @@ Put the cursor over a non blank line then press:
     <Key-n>
 
 
-# Insert a blank line down
+### Insert a blank line down
 
 As the keycommand to insert a blank line up, this one works in NORMAL mode. 
 Put the cursor over a line then press:
