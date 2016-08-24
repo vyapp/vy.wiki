@@ -1,7 +1,6 @@
 In vy, commands are merely python functions that are exposed to the user. The following commands are
 the most basic ones.
 
-
 ### Post code onto codepad.org
 
 The command below is used to post the contents of the target areavi on codepad.org:
@@ -44,11 +43,25 @@ vsplit()
 
 ### Horizontal split
 
-Splits horizontally:
+This one adds a horizontal pane:
 
 ~~~python
 hsplit()
 ~~~
+
+
+### Write changes
+
+This function is used to write file changes:
+
+~~~python
+s()
+~~~
+
+
+
+
+
 
 
 
