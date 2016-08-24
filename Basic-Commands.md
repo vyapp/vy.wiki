@@ -58,6 +58,13 @@ This function is used to write file changes:
 s()
 ~~~
 
+### How to quit?
+
+Well, it is similar to vim, just issue:
+
+~~~python
+q()
+~~~
 
 
 
