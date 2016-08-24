@@ -16,7 +16,7 @@ It opens up the default browser.
 ### Save file
 
 
-This python function can be used to save the contents of the target areavi into a file.
+This python function can be used to save the contents of the target areavi into a file:
 
 
 ~~~python
@@ -27,8 +27,28 @@ ss('filename')
 ### Load a file
 
 After executing the following function it loads the specified filename into the target
-areavi instance.
+areavi instance:
 
 ~~~python
 lo('filename')
 ~~~
+
+### Vertical split
+
+The following function add a vertical pane:
+
+~~~python
+vsplit()
+~~~
+
+
+### Horizontal split
+
+Splits horizontally:
+
+~~~python
+hsplit()
+~~~
+
+
+
