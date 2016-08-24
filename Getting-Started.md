@@ -1,5 +1,3 @@
-# Introduction
-
 The *vy* editor is one of the most powerful text editors around. It has a great plugin API, a nifty scheme of keystrokes and it is extremely efficient in terms of hardware resources. The vy power comes at a cost, however: When getting started users face a steep learning curve.
 
 I used to love vim it was so amazing to play around with its features and work with it. But i knew i couldn't take the best out of it if i didn't
@@ -15,7 +13,7 @@ only when you need to add or change some text. There are other auxiliary modes l
 I love vy for the same reason i loved vim and hated emacs, vy is much more healthy than emacs because the basic set of keystrokes
 is more handy. No need for many modifiers, if there is need for modifiers then they were chosen carefully.
 
-# How to read this book?
+## How to read this book?
 
 This book goes through all standard cases of using vy as an editor/ide. It describes some possible
 scenaries in which the keycommands are useful as well as explain step by step how to use the keycommands.
@@ -23,7 +21,7 @@ scenaries in which the keycommands are useful as well as explain step by step ho
 This book should work as a complete introduction and a reference for vy editor. It covers all cases from
 keystrokes to implementing new plugins. 
 
-# What is a modal editor?
+## What is a modal editor?
 
 A modal editor is an editor that can be in different states. It performs different actions
 from each state it is in. When vy is NORMAL mode and you press:
@@ -39,7 +37,7 @@ it will merely insert the character 'j' at the cursor position.
 The vy editor permits the implementation of new modes, it means that there could exist modes for
 programming languages, filemanagers etc.
 
-# What is a keycommand?
+## What is a keycommand?
 
 Along this intro i'll use some terms like keycommands, AreaVi instances. A keycommand is a mapping 
 between a keystroke event and a python function. When a key that generates an event is pressed and 
@@ -72,13 +70,13 @@ Consider now:
 What does it mean? It means that to perform the keycommand above then one would keep the key Control pressed
 then press 'H'.
 
-# The statusbar
+## The statusbar
 
 The vy statusbar has fields to show messages, display the mode in which vy is in, show cursor line and column.
 Some keycommands display messages to inform the user of the success of an operation.
 
 
-# First steps
+## First steps
 
 Once vy is installed then open a terminal then type.
 
@@ -100,7 +98,7 @@ The NORMAL mode is where most basic functinonalities are implemented in. This mo
 like opening files, saving files, making the cursor jump to positions, searching pattern of text, replacing ranges
 of text etc.
 
-# Basic features
+## Basic features
 
 The first thing you will want to learn is how to move around a file. 
 When you're in NORMAL mode, you will want to remember the following keys and what they do:
@@ -154,6 +152,7 @@ The best way to learn is practice. Take a few minutes to try vy out.
 Open up a terminal and type vy filename. Enter insert mode and type a bit and then hit Escape 
 to start practicing movement around the file. Once you feel you're getting the vibe of it, 
 it's time to try some editing.
+
 
 
 

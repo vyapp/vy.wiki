@@ -1,6 +1,8 @@
-# Blank line insertion
+The following keycommands are responsible for performing basic editting on text.
 
-There are other ways of switching to INSERT mode, these are handy sometimes.
+## Blank line insertion
+
+These are used as shorthand for switching to INSERT MODE.
 
 ### Insert a blank line up
 
@@ -21,7 +23,7 @@ Put the cursor over a line then press:
 
 It will insert a blank line below the cursor line then put vy in INSERT mode.
 
-# Operating on selections
+## Operating on selections
 
 In vy, for simplicity and speed, there is no visual mode for selecting text, it is all
 done on NORMAL mode mostly. In this way, the keycommands to perform operations on selected text
@@ -135,7 +137,7 @@ Then move the cursor to a given position then press:
 
 It will paste the copied text in the cursor position.
 
-# Fixing mistakes
+## Fixing mistakes
 
 Sometimes it may happen of some operation being performed over text that shouldn't be done at all. 
 The following keycommands are used to fix mistakes of this type.
@@ -154,6 +156,7 @@ text operations but you notice you just were mistaken when undoing the text oper
 Well, i would press in NORMAL mode the following keycommand below:
 
     <Key-period>
+
 
 
 
