@@ -22,7 +22,7 @@ then the cursor will jump to the corresponding char.
 
 When in JUMP_NEXT mode it is possible to switch to INSERT mode by pressing:
 
-    <Tab>
+    <BackSpace>
 
 It spares some time in some occasions.
 
@@ -32,7 +32,7 @@ It spares some time in some occasions.
 
 When in JUMP_NEXT mode it is possible to press:
 
-    <Control-v>
+    <Tab>
 
 It will select the range of text between the initial cursor position to the current cursor position.
 It drops a range selection mark when it enters JUMP_NEXT mode.
@@ -58,7 +58,7 @@ the cursor will jump to the previous occurrence of the char.
 
 In order to spare some time when in JUMP_BACK mode it is possible to press:
 
-    <Tab>
+    <BackSpace>
 
 Then get in INSERT mode.
 
@@ -68,10 +68,11 @@ Then get in INSERT mode.
 
 When in JUMP_BACK mode it is possible to press:
 
-    <Control-v>
+    <Tab>
 
 It will select the range of text between the initial cursor position to the current cursor position.
 It drops a range selection mark when it enters JUMP_BACK mode.
+
 
 
 
