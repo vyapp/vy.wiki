@@ -28,4 +28,12 @@ Then press:
 
 In case of failure or success a msg would appear on the statusbar.
 
+### Save as dialog window
+
+It is possible to save a file with a new name by opening a save as dialog window.
+Switch to NORMAL mode then press:
+
+    <Shift-s>
+
+
 
