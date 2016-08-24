@@ -28,7 +28,6 @@ For such, switch to the IRC connection tab then press:
 
 In IRC mode.
 
-***
 
 ### Switch to IRC mode
 
@@ -43,7 +42,6 @@ by pressing:
 
     <Control-e>
 
-***
 
 ### Send IRC commands
 
@@ -54,7 +52,6 @@ Switch to an irc connection tab or an irc channel tab then press:
 
 In IRC mode. 
 
-***
 
 ### Identify nick
 
@@ -74,7 +71,6 @@ Some irc networks uses the command below:
 NickServ identify nick_password
 ~~~
 
-***
 
 ### Join a channel
 
@@ -88,7 +84,6 @@ In IRC mode then type:
 JOIN #channel
 ~~~
 
-***
 
 ### Part from a channel
 
@@ -102,7 +97,6 @@ Then type:
 PART #channel
 ~~~
 
-***
 
 ### Change nick
 
@@ -125,7 +119,6 @@ Switch to one of the IRC network tabs then press:
 in IRC mode to type the nick of the user. 
 It will create a new tab whose title is the user's nick.
 
-***
 
 ### Send messages to channels and users
 
@@ -173,4 +166,5 @@ to irc.freenode.org by executing the function irc_freenode either from:
 or
 
     <Key-semicolon>
+
 

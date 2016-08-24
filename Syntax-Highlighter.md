@@ -22,7 +22,6 @@ from pygments.styles.tango import TangoStyle
 autoload(vyapp.plugins.syntax.spider, TangoStyle())
 ~~~
 
-***
 
 ### Creating new syntax highlight styles
 
@@ -30,5 +29,5 @@ It is possible to implement new syntax highlight styles and do the import from t
 As vy uses python pygments to do syntax highlight, check out creation of new styles from python
 pygments.
 
-***
+
 
