@@ -1,5 +1,4 @@
-JUMP_NEXT mode
-==============
+## JUMP_NEXT mode
 
 There are circumstance that some keycommands wouldn't work well to place the cursor
 at the desired position. This mode will solve the problem. 
@@ -39,8 +38,7 @@ It drops a range selection mark when it enters JUMP_NEXT mode.
 
 
 
-JUMP_BACK mode
-==============
+## JUMP_BACK mode
 
 This mode performs the opposite of the JUMP_NEXT, it places the cursor on the previous occurrence
 of a char. 
@@ -72,6 +70,7 @@ When in JUMP_BACK mode it is possible to press:
 
 It will select the range of text between the initial cursor position to the current cursor position.
 It drops a range selection mark when it enters JUMP_BACK mode.
+
 
 
 

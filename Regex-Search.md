@@ -31,8 +31,6 @@ from the cursor position by pressing:
 In Get mode.
 
 
-
-
 ### Search down
 
 After having set a search pattern, press the keycommand below in Get mode:
@@ -79,6 +77,7 @@ Once a pattern is set, a replacement is set, then one can do replacement for the
 inside a selected region by pressing the keycommand below in NORMAL mode:
 
     <Alt-semicolon>
+
 
 
 
