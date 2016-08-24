@@ -1,9 +1,3 @@
-### The global mode
-
-The global mode is a mode that if there is a handle/function mapped to an event in such a mode
-then such a handle will be called no matter in which mode is in.
-
-
 ### The ALPHA mode
 
 The ALPHA mode implements some keycommands that aren't very often used.
@@ -42,6 +36,7 @@ DELTA is an auxiliary mode as ALPHA, BETA, GAMMA are. It is implemented in NORMA
     <Key-6>
 
 It would get vy in DELTA mode.
+
 
 
 
