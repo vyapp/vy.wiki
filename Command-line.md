@@ -1,3 +1,12 @@
+### Open a file from command line
+
+Pass the filenames to vy as arguments on the command line:
+
+    vy file1 file2 file3 file4 ...
+
+It would open four tabs.
+
+
 ### Opening files in panes/tabs from command line
 
 It is possible to open files from command lines in different panes/tabs.
@@ -51,4 +60,5 @@ and one for /dev/null like:
 
     vy -l "[[['/home/tau/lib/esc-code/bash/cmd-esc.sh', '/dev/null']]]"
    
+
 
