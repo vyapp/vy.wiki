@@ -45,11 +45,12 @@ Switch to ALPHA mode then press:
 
     <Key-s>
 
-### Load current loaded arevi file in the browser
+### Load current file in the browser
 
 If you have an html file that is opened, it is possible to make the browser open it by switching to
 ALPHA mode then pressing:
 
     <Key-o>
+
 
 
