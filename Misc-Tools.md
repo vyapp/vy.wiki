@@ -27,3 +27,29 @@ It will appear on the statusbar a msg saying the file path was copied to the cli
 Try pasting it somewhere.
 
 
+### Open cursor url
+
+It is possible to open the url under the cursor in the default browser, switch to ALPHA mode
+then press:
+
+    <Key-l>
+
+This shortcut is useful sometimes.
+
+### Download clipboard url source
+
+This keycomand is useful to quickly view the source code of a given url that was copied
+to the clipboard.
+
+Switch to ALPHA mode then press:
+
+    <Key-s>
+
+### Load current loaded arevi file in the browser
+
+If you have an html file that is opened, it is possible to make the browser open it by switching to
+ALPHA mode then pressing:
+
+    <Key-o>
+
+
