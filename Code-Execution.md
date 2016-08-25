@@ -28,20 +28,10 @@ as output target.
 Try now typing other commands like:
 
 ~~~python
-for ind in xrange(10):
-    print ind
+for ind in xrange(10): print ind;
 ~~~
 
-Switch to INSERT mode by pressing:
-
-    <Key-i>
-
-or 'i' in Global mode, insert some blank lines then
-switch back to Global mode by pressing:
-
-    <Escape>
-
-Then try picking up a different position where to drop python code output by pressing:
+Try picking up a different position where to drop python code output by pressing:
 
     <Alt-bracketleft>
 
@@ -49,10 +39,6 @@ in Global mode.
 
 You will notice that it is possible to set different places where to drop python code output.
 It is particularly useful in some situations.
-
-When dealing with vim, one drops vim commands to vim, when dealing with vy one inserts
-python functions. You can define your own python functions inside plugins to perform 
-all kind of different tasks.
 
 ### Set output targets
 
@@ -88,10 +74,10 @@ The command works in Global mode.
 
 Some of vy plugins expose some functions/commands that work on the concept of an AreaVi target. Some functions operate on
 AreaVi instances, an example is the CPPaste() function that posts code onto codepad.org. Code that is executed
-using the key command below in NORMAL mode it has the last AreaVi instance that had focus as target:
+using the key command below in Global mode it has the last AreaVi instance that had focus as target:
 
 
-    <Key-semicolon>
+    <Alt-semicolon>
 
 
 But code that is executed from selected regions of text can have a different AreaVi instance as target to operate on.
@@ -104,7 +90,7 @@ to execute python functions from selected regions of text that operate on the Ar
 as target. 
 
 Try setting a command target then executing CPPaste() from other AreaVi instance with the following command
-in Global mode after having selected the text 'CPPaste()':
+in NORMAL mode after having selected the text 'CPPaste()':
 
     <Key-semicolon>
 
@@ -125,6 +111,7 @@ vyapp.plugins.ENV
 ~~~
 
 When code is executed through the key commands below then it is executed in the dictionary shown above:
+
 
 
 
