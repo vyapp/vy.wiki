@@ -46,7 +46,7 @@ switch the focus to the tab that has alpha.py then press:
 in Global mode, it will open a vertical areavi instance.  Switch the focus to that areavi instance then 
 make it an output target by pressing: 
 
-    <Tab> 
+    <Alt-bracketleft>  
 
 in Global mode. Switch the focus to the tab that has beta.py opened then press:
 
@@ -54,7 +54,7 @@ in Global mode. Switch the focus to the tab that has beta.py opened then press:
 
 to create a vertical area to set output target on by pressing:
 
-    <Tab> 
+    <Alt-bracketleft> 
 
 as it was done with the tab having alpha.py.
 
@@ -199,4 +199,5 @@ When the debugging process has finished it is possible to terminate the process 
     <Key-q> 
 
 in PDB mode.
+
 

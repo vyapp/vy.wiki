@@ -19,9 +19,9 @@ from commands that are sent to the bash interpreter.
 
 First of all, pick up an AreaVi instance that you want to read output from bash commands or processes.
 Once you have decided where to read output from commands, switch the focus to the AreaVi instance
-then press in NORMAL mode:
+then press in Global mode:
 
-    <Tab> 
+    <Alt-bracketleft> 
 
 After setting a set of output targets then it is possible to send
 commands to the bash interpreter and read the commands output.
@@ -127,4 +127,5 @@ buffering. The -i argument means that the python interpreter would run in intera
 Sometimes it is needed to restart the bash process, for such, switch to NORMAL mode then press:
 
     <Control-F1>
+
 
