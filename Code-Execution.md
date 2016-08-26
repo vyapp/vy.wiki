@@ -2,7 +2,7 @@
 
 Before dropping python commands to vy it is needed to set where the output should be printed. For such you need
 to use a keycommand. Place the cursor in the AreaVi instance that you want to drop the output of the python commands
-at the line.row then press:
+at the line.col then press:
 
     <Alt-bracketleft> 
 
@@ -111,6 +111,7 @@ vyapp.plugins.ENV
 ~~~
 
 When code is executed through the key commands below then it is executed in the dictionary shown above:
+
 
 
 
