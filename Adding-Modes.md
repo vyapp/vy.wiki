@@ -2,9 +2,7 @@ It possible to create as many modes as one needs. Functions are tied to Tkinter 
 that are tied to physical events like key presses.These events are tied to classes that are vy modes.
 
 Consider the creation of a mode named 'MAIL' that implements tools for reading and sending mail from vy.
-One Would create a file named `mail.py` and place it in `~/.vy/mail.py` it is together with the `vyrc` file.
-
-`mail.py`
+Create the following file: `~/.vy/mail.py`
 
 ~~~python
 def install(area):
@@ -29,4 +27,5 @@ After that, it would be enough to add the following lines in your `vyrc` file.
 import mail
 autoload(mail)
 ~~~
+
 
