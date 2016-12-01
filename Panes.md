@@ -15,7 +15,7 @@ Just press in Global mode:
 
 ### Move focus one pane up
 
-Move the focus one pane up, press:
+Just press:
 
     <Control-Alt-k>
 
@@ -48,6 +48,7 @@ The way to remove a focused pane is by pressing:
     <Alt-X>
 
 in Global mode.
+
 
 
 
