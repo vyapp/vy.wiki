@@ -1,0 +1,1 @@
+This page explains how to get ruby completion working with vy.
