@@ -12,7 +12,7 @@ although the beginner should go through basic topics like basic editing, basic i
 
 Screenshots with pygments themes.
 
-[Wiki](https://github.com/iogf/vy/wiki/Screenshots)
+[Themes](https://github.com/iogf/vy/wiki/Screenshots)
 
 ### Other resources
 
@@ -21,6 +21,7 @@ This is a russian translation.
 [Documentation](http://vy.branchable.com/)
 
 Thnaks to gry :)
+
 
 
 
