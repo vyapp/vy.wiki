@@ -1,6 +1,6 @@
-![screenshot-1](https://github.com/iogf/vy/wiki/screenshot-1.jpg)
-
 Welcome to the vy's Wiki!
+
+![screenshot-1](https://github.com/iogf/vy/wiki/screenshot-1.jpg)
 
 In this Wiki you'll find enough documentation to learn how to use vy as an IDE
 as well as extending vy with plugins.
@@ -21,6 +21,7 @@ This is a russian translation.
 [Documentation](http://vy.branchable.com/)
 
 Thnaks to gry :)
+
 
 
 
