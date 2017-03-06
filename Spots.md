@@ -1,11 +1,11 @@
-### Picking spots
+### Create a spot
 
-Sometimes we need to create marks to remember text positions. The way to create a mark
-in vy is by shading a line. Switch to NORMAL mode, then place the cursor on the desired line:
+Sometimes we need to create marks to remember text positions. For creating a spot 
+just switch to NORMAL mode, then place the cursor on the desired line then press:
 
     <Control-b>
 
-It will shade the line, in order to unshade just press again the same Key-Comamnd.
+It will shade the line, in order to unshade just press again the same Keycomamnd.
 
 
 ### Jump to the previous spot
@@ -42,3 +42,9 @@ to place the cursor on. Try inserting the following values
 
 In a file with more than 5 lines.
 
+### Notes
+
+Some plugins may use vy spots plugin functionality to improve
+utility. It happens with html_checker plugin, html_checker plugin
+creates spots over lines with errors, then it is possible
+to jump back/next to the errors by using spots's keycommands.
