@@ -1,0 +1,1 @@
+Namesplaces are defined by plugins for defining custom set of keycommands.
