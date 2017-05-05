@@ -17,7 +17,8 @@ def handle2(event):
 
 def install(area, *args, **kwargs):
     area.install('plugin-namespace', 
-    ('mode', 'event0', handle0), ('mode', 'event1', handle1), ...)
+    ('mode', 'event0', handle0), 
+    ('mode', 'event1', handle1), ...)
 ~~~
 
 A keycommand plugin have a plugin namespace that is used for customization of its keycommands
@@ -67,7 +68,8 @@ class Name(object):
         # Saving the instance for later usage.
         self.area = area
         area.install('plugin-namespace', 
-        ('mode', 'event0', self.handle0), ('mode', 'event1', self.handle1), ...)
+        ('mode', 'event0', self.handle0), 
+        ('mode', 'event1', self.handle1), ...)
     
     def handle0(self, event):
         pass
