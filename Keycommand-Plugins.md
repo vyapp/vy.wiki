@@ -60,7 +60,7 @@ Try opening some tabs, panels.
 #### Class based
 
 Class based plugins are used when it is necessary to save state
-across events that happens in a given AreaVi.
+across events that happen in a given AreaVi.
 
 ~~~python
 class Name(object):
