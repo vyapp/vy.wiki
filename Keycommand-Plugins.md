@@ -108,7 +108,7 @@ import counter
 autoload(counter)
 ~~~
 
-Once vy is running in NORMAL mode whenever the event '<Control-z>' happens
+Once vy is running in NORMAL mode whenever the event **'<Control-z>'** happens
 it increases the variable and shows its value on the statusbar.
 
 
