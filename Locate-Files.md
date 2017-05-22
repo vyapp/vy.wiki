@@ -7,9 +7,7 @@ Consider you need to edit a file whose path is:
 **/home/tau/projects/escs.python-code/escs.py**
 
 The fsniff plugin implements the **locate** functionality 
-in an enhanced way.
-
-This keycommand works in GLOBAL mode, press:
+in an enhanced way. This keycommand works in GLOBAL mode, press:
 
 ~~~
 <Alt-minus>
@@ -22,9 +20,8 @@ escs pyt .py
 ~~~
 
 The fsniff plugin will guess the path based on your pattern and 
-it will show up on the statusbar. 
-
-When the matched path is the desirable one it is enough to hit:
+it will show up on the statusbar. When the matched path is the desirable 
+one it is enough to hit:
 
 ~~~
 <Return>
