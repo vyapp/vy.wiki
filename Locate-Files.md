@@ -53,7 +53,7 @@ there is a quicker way, you press:
 <Control-equal>
 ~~~
 
-In global mode then type the pattern:
+In GLOBAL mode then type the pattern:
 
 ~~~
 et olv conf
