@@ -4,7 +4,7 @@ The Fsniff Plugin uses the unix command **locate** to quickly open files.
 
 Consider you need to edit a file whose path is:
 
-** /home/tau/projects/escs.python-code/escs.py **
+**/home/tau/projects/escs.python-code/escs.py**
 
 The fsniff plugin implements the **locate** functionality 
 in an enhanced way.
@@ -26,13 +26,13 @@ it will show up on the statusbar.
 
 When the matched path is the desirable one it is enough to hit:
 
-Try creating a structure similar to that and typing
-patterns, it will help you to better understand this
-feature.
-
 ~~~
 <Return>
 ~~~
+
+Try creating a structure similar to that and typing
+patterns, it will help you to better understand this
+feature.
 
 For canceling it is enough to hit:
 
@@ -74,5 +74,6 @@ Once you hit:
 ~~~
 
 The file will be opened in a new tab.
+
 
 
