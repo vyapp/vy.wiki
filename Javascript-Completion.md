@@ -5,22 +5,16 @@ It is needed to have nodejs and tern package installed, if node is installed it'
     npm -g install tern
 
 In order to enable javascript autompletion it is needed to add the following lines of code
-in your ~/.vy/vyrc file.
+in your ~/.vy/vyrc file. Just uncomment the lines below.
+
+Notice the class attributes PATH and PORT correspond to where tern is installed and to the port
+that you want the tern servver to run on.
 
 ~~~python
-# Initializes the tern daemon and installs javascript 
-# autocomplete plugin. Notice 'tern' should stand for your tern plugin path.
-# It means where your tern script is in.
-
-import vyapp.plugins.javascript_completion
-from vyapp.plugins.javascript_completion import Tern, javascript_tools
-tern = Tern('tern')
-
-# Turns the command active_javascript_completion available, such a command
-# permits to have javascript autocompletion in files with no javascript extension.
-
-javascript_tools(tern)
-autoload(vyapp.plugins.javascript_completion, tern)
+from vyapp.plugins import javascript_completion
+javascript_completion.JavascriptCompletion.PATH = 'tern'
+javascript_completion.JavascriptCompletion.PORT = 1234
+autoload(vyapp.plugins.javascript_completion)
 ~~~
 
 For autocompletion, just press:
@@ -28,4 +22,5 @@ For autocompletion, just press:
     <Control-period>
 
 In javascript files.
+
 
