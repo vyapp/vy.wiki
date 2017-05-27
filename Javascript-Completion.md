@@ -8,7 +8,7 @@ In order to enable javascript autompletion it is needed to add the following lin
 in your ~/.vy/vyrc file. Just uncomment the lines below.
 
 Notice the class attributes PATH and PORT correspond to where tern is installed and to the port
-that you want the tern servver to run on.
+that you want the tern server to run on.
 
 ~~~python
 from vyapp.plugins import javascript_completion
