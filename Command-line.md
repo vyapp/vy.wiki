@@ -15,7 +15,7 @@ Consider you have three files, alpha, beta, gamma.
 
 if you type in a terminal:
 
-    vy -l "[[['alpha', 'beta'], ['gamma']]]"
+    vy -p alpha beta -p gamma
 
 The vy editor will open these three files in one tab.
 It will look like:
@@ -30,7 +30,7 @@ It will look like:
 If you hve four files, alpha, beta, gamma, zeta
 then you type:
 
-    vy -l "[[['alpha', 'beta'], ['gamma']], [['zeta']]]"
+    vy -p alpha beta -p gamma -t -p zeta
 
 
 It will open alpha, beta, gamma in a tab and zeta in other tab:
@@ -43,7 +43,7 @@ It will open alpha, beta, gamma in a tab and zeta in other tab:
     ----------------
 
 
-If you switch the focused tab with <Shift-F10| to the right then you will get:
+The zeta tab would look like:
 
     |Alpha|zeta|
     ----------------
@@ -53,12 +53,9 @@ If you switch the focused tab with <Shift-F10| to the right then you will get:
     ----------------
 
 
-It is useful when dealing with some scheme of files. I use vy as a terminal like
-because i use e-scripts to automatize all kind of tasks like pushing onto github etc.
-So, i keep a quick-esc.sh file in which i open two panes, one for the file quick-esc.sh
-and one for /dev/null like:
-
-    vy -l "[[['/home/tau/lib/esc-code/bash/cmd-esc.sh', '/dev/null']]]"
+The parameter **-t** stands for 'new tab', **-p** stands for 'panel', in this
+way you control how your files get opened.
    
+
 
 
