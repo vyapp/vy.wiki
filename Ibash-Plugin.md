@@ -77,16 +77,13 @@ Check out if it is already set with:
 echo $SUDO_ASKPASS
 ~~~
 
-If it is not set then it is needed to check where vy askpass script is located.
-
-~~~
-whereis askpass
-~~~
+If it is not set then it is needed to install some askpass program. 
+One available option is x11-ssh-askpass.
 
 Issue the command below to have the SUDO_ASKPASS permanently set.
 
 ~~~
-echo 'export SUDO_ASKPASS=path/askpass' >> ~/.bashrc
+echo 'export SUDO_ASKPASS=path/x11-ssh-askpass' >> ~/.bashrc
 ~~~
 
 The path is the folder where askpass script is located. It is generally located in /usr/bin.
@@ -127,5 +124,6 @@ buffering. The -i argument means that the python interpreter would run in intera
 Sometimes it is needed to restart the bash process, for such, switch to NORMAL mode then press:
 
     <Control-F1>
+
 
 
