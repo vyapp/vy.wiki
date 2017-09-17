@@ -1,9 +1,9 @@
-The PDB mode is a mode used to debug python applications. It is possible to set breakpoints and run code step by step.
+The pdb plugin is used to debug python applications. It is possible to set breakpoints and run code step by step.
 The cursor follow the program flow and breakpoints turn into shaded lines. It follows the flow even through multiple packages/modules.
 
 ### Getting ready to debug a python application
 
-In order to use PDB mode it is needed to create areavi instances and setting them as output targets for the debugger process.
+In order to use pdb plugin it is needed to create areavi instances and setting them as output targets for the debugger process.
 Consider the basic python application shown below.
 
 Create the following dir:
@@ -62,26 +62,22 @@ Once the output targets were set on the areavi instances it is possible now to r
 on these areavi instances. Now it is possible to send debug commands to the process and watch the flow of the program.
 
 
-### Switch to PDB mode
+### Switch to PYTHON mode
 
-The PDB mode is implemented in BETA mode. Once having set output targets for the debug process, it is time to set vy
-on PDB mode, for such, switch to BETA mode by pressing:
+The PYTHON mode is implemented in NORMAL mode. Once having set output targets for the debug process, it is time to set vy
+on PYTHON mode, for such, switch to PYTHON mode by pressing:
 
-    <Key-4> 
+    <Key-exclam> 
 
-In NORMAL mode then: 
-
-    <Key-p> 
-
-in BETA mode.
+In NORMAL mode then.
 
 ### Start a process
 
-Once in PDB mode it is possible to start a python process through the debugger by pressing:
+Once in PYTHON mode it is possible to start a python process through the debugger by pressing:
 
     <Key-1> 
 
-in PDB mode. It is important to notice that using this key command there is no way to pass command line arguments. Once
+in PYTHON mode. It is important to notice that using this key command there is no way to pass command line arguments. Once
 the process was successful started then the debugger will output information about the program flow on
 the output targets that were set.
 
@@ -91,7 +87,7 @@ It is possible to pass command line arguments to the python application by press
 
     <Key-2> 
 
-in PDB mode. The arguments are split using shlex module.
+in PYTHON mode. The arguments are split using shlex module.
 
 ### Set a break point
 
@@ -99,7 +95,7 @@ The line over the cursor is set as a breakpoint if the keycommand:
 
     <Key-b> 
 
-is issued in PDB mode. The line will be shaded then it is possible to run other keycommands like:
+is issued in PYTHON mode. The line will be shaded then it is possible to run other keycommands like:
 
     <Key-c> 
 
@@ -111,7 +107,7 @@ In order to set a temporary breakpoint, press:
 
     <Key-B> 
 
-in PDB mode, the line cursor line will be shaded and when the debugger hits that breakpoint the line will be unshaded.
+in PYTHON mode, the line cursor line will be shaded and when the debugger hits that breakpoint the line will be unshaded.
 
 ### Remove a breakpoint
 
@@ -120,11 +116,11 @@ then press:
 
     <Control-c> 
 
-in PDB mode. The line will be unshaded.
+in PYTHON mode. The line will be unshaded.
 
 ### Clear all break points
 
-In PDB mode it is enough to press:
+In PYTHON mode it is enough to press:
 
     <Control-C> 
 
@@ -136,7 +132,7 @@ The keycommand:
 
     <Key-s> 
 
-in PDB mode is used to execute code step by step. It sends a '(s)tep' to the debugger.
+in PYTHON mode is used to execute code step by step. It sends a '(s)tep' to the debugger.
 it basically executes the current line, stop at the first possible occasion (either in a function that is called or on the next line in the current function).
 
 ### Stop at the next breakpoint
@@ -145,7 +141,7 @@ In order to stop at the next breakpoint, press:
 
     <Key-c> 
 
-in PDB mode. It sends a '(c)ontinue' to the debugger process.
+in PYTHON mode. It sends a '(c)ontinue' to the debugger process.
 
 ### Print a stack trace most recent frame at the bottom
 
@@ -153,7 +149,7 @@ Press the keycommand:
 
     <Key-w> 
 
-in PDB mode. It will send a '(w)here' to the debugger process.
+in PYTHON mode. It will send a '(w)here' to the debugger process.
 
 ### Execute selected text in the current context
 
@@ -162,7 +158,7 @@ in some contexts/scope, for such, select the statement text then press:
 
     <Key-e> 
 
-in PDB mode. The statement text will be sent to the debugger process then will be executed.
+in PYTHON mode. The statement text will be sent to the debugger process then will be executed.
 
 ### Evaluate selected text in the current context
 
@@ -172,7 +168,7 @@ then press:
 
     <Key-p> 
 
-in PDB mode.
+in PYTHON mode.
 
 ### Inject python code to be executed in the current context
 
@@ -182,7 +178,7 @@ to be executed. For such, press:
 
     <Key-r> 
 
-in PDB mode, it will appear an inputbox where to insert the statement text.
+in PYTHON mode, it will appear an inputbox where to insert the statement text.
 
 ### Inject python code to be evaluated in the current context
 
@@ -190,7 +186,7 @@ In order to inject code to be evaluated in some contexts/scope, press:
 
     <Key-x> 
 
-in PDB mode. It will open an inputbox where to type the expression text to be evaluated.
+in PYTHON mode. It will open an inputbox where to type the expression text to be evaluated.
 
 ### Terminate the process
 
@@ -198,6 +194,6 @@ When the debugging process has finished it is possible to terminate the process 
 
     <Key-q> 
 
-in PDB mode.
+in PYTHON mode.
 
 
