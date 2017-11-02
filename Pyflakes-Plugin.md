@@ -31,7 +31,7 @@ Then press:
 <Key-h>
 ~~~
 
-It will open a small windows with the issues that were reported by
+It will open a small window with the issues that were reported by
 pyflakes. Use the keys below to scroll up/down/left/right:
 
 ** Up **
