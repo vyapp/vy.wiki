@@ -19,7 +19,7 @@ autoload(vyapp.plugins.python_checker)
 ~~~
 
 Open some python code that has some flaws like not used imports etc
-then switch to PYTHON mode with:
+then switch to **PYTHON** mode with:
 
 ~~~
 <Key-exclam>
