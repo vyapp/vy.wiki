@@ -34,40 +34,40 @@ Then press:
 It will open a small window with the issues that were reported by
 pyflakes. Use the keys below to scroll up/down/left/right:
 
-** Up **
+**Up**
 
 ~~~
 <Key-k>
 ~~~
 
 
-** Down **
+**Down**
 
 ~~~
 <Key-j>
 ~~~
 
-** Scroll left **
+**Scroll left**
 
 ~~~
 <Key-h>
 ~~~
 
-** Scroll right **
+**Scroll right**
 
 ~~~
 <Key-l>
 ~~~
 
 
-** Close options **
+**Close options**
 
 ~~~
 <Escape>
 ~~~
 
 
-** Select option **
+**Select option**
 
 ~~~
 <Return>
