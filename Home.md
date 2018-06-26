@@ -14,13 +14,6 @@ Screenshots with pygments themes.
 
 [Themes](https://github.com/iogf/vy/wiki/Screenshots)
 
-### Other resources
-
-This is a russian translation.
-
-[Documentation](http://vy.branchable.com/)
-
-Thnaks to gry :)
 
 
 
