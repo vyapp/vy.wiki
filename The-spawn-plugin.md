@@ -116,7 +116,7 @@ to spawn all kind of processes that you often use.
 For such you could do:
 
 ~~~python
-from spawn.unix_platform HSpawn, VSpawn
+from vyapp.plugins.spawn.unix_platform HSpawn, VSpawn
 
 def spawn_some_process():
     HSpawn('command to spawn')
