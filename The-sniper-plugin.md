@@ -23,15 +23,15 @@ Then uncomment the code below in your ~/.vy/vyrc file.
 
 ### Usage
 
-The ysniper plugin is mostly useful for quickly looking up snippets in large code bases. It also
+The sniper plugin is mostly useful for quickly looking up snippets in large code bases. It also
 can be used to look up string patterns in project files. It is inspired by https://github.com/vyapp/fstmt
 plugin.
 
 The most basic usage consists of searching for a given string in the 
-folders that were specified when adding ysniper to your vyrc file.
+folders that were specified when adding sniper to your vyrc file.
 
-Most of the ysniper key commands are implemented in INPUT mode, it means
-that ysniper changes its state when the input text widget is active and
+Most of the sniper key commands are implemented in INPUT mode, it means
+that sniper changes its state when the input text widget is active and
 the key presses are performed.
 
 The plugin implements just two key commands in NORMAL mode.
@@ -42,9 +42,9 @@ The plugin implements just two key commands in NORMAL mode.
 
 The above key command displays an input text widget it is meant to be in
 INPUT mode when it happens. Once in INPUT mode you can press
-key commands to set how ysniper will work.
+key commands to set how sniper will work.
 
-The key commands to set ysniper options are described below.
+The key commands to set sniper options are described below.
 
 These key commands are trigged in INPUT mode it is when
 the input text widget is active.
@@ -72,7 +72,7 @@ The above string would be split by using space and would turn into a list:;
 ['de', 'pat', 'pr']
 ~~~
 
-After that ysniper turns it back into a regex string like:
+After that sniper turns it back into a regex string like:
 
 ~~~
 de.+pat.+pr
@@ -135,7 +135,7 @@ def chmod
 
 ~~~
 
-Then ysniper would show all places where the above string shows up.. It will
+Then sniper would show all places where the above string shows up.. It will
 try to find the string in each one of the files that are in the folders
 that were defined in the Sniper class variable DIRS.
 
@@ -162,11 +162,12 @@ Set wide search off:
 ~~~
 
 This key command can be set when you want to perform searches in files of a given project.
-The ysniper plugin will try to find a .git, .hg or .svn file that corresponds
+The sniper plugin will try to find a .git, .hg or .svn file that corresponds
 to the project root of the current opened file. In case it doesn't
 find such a file it will try to search in your vy HOME directory. When
 vy HOME is not set then the search will be performed solely in the current opened file.
 
-**Note:** The ysniper module is documented and can have its documenttion inspected
+**Note:** The sniper module is documented and can have its documenttion inspected
 from vy.
+
 
