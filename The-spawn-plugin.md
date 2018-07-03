@@ -1,3 +1,19 @@
+In order to get the spawn plugin working it is necessary to import it first.
+
+The spawn plugin comes with two modules,  if you are on unix platforms you can just
+uncomment the unix_platform module otherwise just uncomment the cross platform module.
+
+Open your ~/.vy/vyrc file then look up for the following lines of code
+in your extra command plugins section:
+
+~~~python
+# Spawning processes.
+# import vyapp.plugins.spawn.unix_platform
+
+# Spawning processes cross_platform.
+# import vyapp.plugins.spawn.cross_platform
+~~~
+
 ### Usage
 
 The spawn plugin implements some commands, these commands are merely python functions
