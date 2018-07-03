@@ -1,3 +1,12 @@
+Spawn processs to send/read data from vy. 
+
+It is very useful for running interpreters from vy, one can spawn a programming language
+interpreter then send/read data from. It allows one to quickly test/debug code.
+
+The plugin also can be used to access remote machines through ssh.
+
+### Install
+
 In order to get the spawn plugin working it is necessary to import it first.
 
 The spawn plugin comes with two modules,  if you are on unix platforms you can just
