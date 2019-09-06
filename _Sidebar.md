@@ -14,7 +14,6 @@
 #### [The deadcode Plugin](/home/tau/projects/vy.wiki-code/The-deadcode-Plugin)
 #### [Seek Symbol](/home/tau/projects/vy.wiki-code/Seek-Symbol)
 #### [The snakerr Plugin](/home/tau/projects/vy.wiki-code/The-snakerr-Plugin)
-#### [_Sidebar](/home/tau/projects/vy.wiki-code/_Sidebar)
 #### [Screenshots](/home/tau/projects/vy.wiki-code/Screenshots)
 #### [Syntax Highlighter](/home/tau/projects/vy.wiki-code/Syntax-Highlighter)
 #### [Misc Tools](/home/tau/projects/vy.wiki-code/Misc-Tools)
