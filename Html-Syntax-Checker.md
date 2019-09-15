@@ -11,17 +11,16 @@ Check how to install tidy for your platform.
 
 https://sourceforge.net/projects/tidy/
 
-# Usage
+# Install
 
 Then place the following lines in your ~/.vy/vyrc file in the Extra plugins section:
 
 ~~~python
-import Tidy
 # You may need to setup tidy path here depending on your installation.
 # But if tidy is available in the environment then no need to uncomment this line.
-# Tidy.HtmlChecker.PATH = '/path/to/tidy'
+import tidy
+# tidy.HtmlChecker.PATH = '/path/to/tidy'
 autoload(Tidy)
-
 ~~~
 
 # Usage
