@@ -17,8 +17,8 @@ Then place the code in your ~/.vy/vyrc file.
 ~~~python
 # Used to talk to extern processes, playing with interpreters etc.
 # Available: Unix/Linux
-import ibash
-autoload(ibash)
+import vyapp.plugins.ibash
+autoload(vyapp.plugins.ibash)
 
 ~~~
 
@@ -146,7 +146,7 @@ buffering. The -i argument means that the python interpreter would run in intera
 
 ### Restart the bash process
 
-Sometimes it is needed to restart the bash process, for such, switch to NORMAL mode then precess 
+Sometimes it is needed to restart the bash process, for such, switch to NORMAL mode then process 
 
     <Alt-semicolon>
 
