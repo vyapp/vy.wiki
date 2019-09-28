@@ -30,7 +30,7 @@
 #### [Code Execution](https://github.com/vyapp/vy/wiki/Code-Execution)
 #### [Syntax Highlighter](https://github.com/vyapp/vy/wiki/Syntax-Highlighter)
 #### [Misc Tools](https://github.com/vyapp/vy/wiki/Misc-Tools)
-#### [Drop-Read-Bash-Data](https://github.com/vyapp/vy/wiki/Drop-Read-Bash-Data)
+#### [Drop/Read Bash Data](https://github.com/vyapp/vy/wiki/Drop-Read-Bash-Data)
 #### [The spawn plugin](https://github.com/vyapp/vy/wiki/The-spawn-plugin)
 #### [Pinned Modes](https://github.com/vyapp/vy/wiki/Pinned-Modes)
 #### [Namespaces](https://github.com/vyapp/vy/wiki/Namespaces)
