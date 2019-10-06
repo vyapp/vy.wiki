@@ -25,6 +25,7 @@
 #### [The snakerr Plugin](https://github.com/vyapp/vy/wiki/The-snakerr-Plugin)
 #### [Ycmd Completion](https://github.com/vyapp/vy/wiki/Ycmd-Completion)
 #### [Tern Javascript Completion](https://github.com/vyapp/vy/wiki/Tern-Javascript-Completion)
+#### [Gocode Golang Completion](https://github.com/vyapp/vy/wiki/Gocode-Golang-Completion)
 #### [Python Debugger](https://github.com/vyapp/vy/wiki/Python-Debugger)
 #### [Basic Commands](https://github.com/vyapp/vy/wiki/Basic-Commands)
 #### [Command Search](https://github.com/vyapp/vy/wiki/Command-Search)
