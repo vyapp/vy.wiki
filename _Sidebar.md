@@ -24,6 +24,7 @@
 #### [The deadcode Plugin](https://github.com/vyapp/vy/wiki/The-deadcode-Plugin)
 #### [The snakerr Plugin](https://github.com/vyapp/vy/wiki/The-snakerr-Plugin)
 #### [Ycmd Completion](https://github.com/vyapp/vy/wiki/Ycmd-Completion)
+#### [Tern-Javascript-Completion](https://github.com/vyapp/vy/wiki/Tern-Javascript-Completion)
 #### [Python Debugger](https://github.com/vyapp/vy/wiki/Python-Debugger)
 #### [Basic Commands](https://github.com/vyapp/vy/wiki/Basic-Commands)
 #### [Command Search](https://github.com/vyapp/vy/wiki/Command-Search)
@@ -53,7 +54,4 @@
 #### [Coding Keycommands](https://github.com/vyapp/vy/wiki/Coding-Keycommands)
 #### [Coding Debuggers](https://github.com/vyapp/vy/wiki/Coding-Debuggers)
 #### [Contributors](https://github.com/vyapp/vy/wiki/Contributors)
-
-
-
 
