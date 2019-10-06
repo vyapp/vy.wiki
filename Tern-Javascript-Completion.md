@@ -1,10 +1,8 @@
-# autojs
-
 Autocompletion for javascript using ternjs.
 
 ![ternjs-screenshot-0](ternjs-screenshot-0.jpg)
 
-# Install
+### Install
 
 The plugin depends on:
 
