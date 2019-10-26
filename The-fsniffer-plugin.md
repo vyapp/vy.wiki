@@ -33,7 +33,7 @@ Suppose you have a file whose path is:
 For opening that file by using fsniffer plugin you would just press:
 
 ~~~
-<Alt-minus>
+<Alt-y>
 ~~~
 
 It will be shown an input area then try typing:
@@ -42,8 +42,9 @@ It will be shown an input area then try typing:
 et solv 
 ~~~
 
-You would notice a possible match being shown on the statusbar. In case the path
-matches your desired file just press:
+It would list possible matches in a file picker window.
+
+Just select your desired file then hit:
 
 ~~~
 <Return>
@@ -51,21 +52,5 @@ matches your desired file just press:
 
 You would have the file contents loaded in your current AreaVi instance.
 
-When the match attempt fails then you can just retype your pattern
-and it will be updated automatically.
-
-Try pressing:
-
-~~~
-<Alt-equal>
-~~~
-
-Then type:
-
-~~~
-et sol con f
-~~~
-
-It would open the file in a new tab.
 
 
