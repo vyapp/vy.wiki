@@ -7,17 +7,11 @@ Golang autocompletion plugin using gocode engine.
 The gohints plugin uses https://github.com/nsf/gocode
 You need to install the gocode package.
 
-After gocode is installed just install gohints with:
-
-~~~
-pip install gohints
-~~~
-
 Then open your ~/.vy/vyrc file and place the code below in the extra plugins section.
 
 ~~~python
 from vyapp.plugins.gohints import GolangCompletion
-# GolangCompletion.PATH ='~/.go/bin/gocode'
+GolangCompletion.PATH ='/path/to/gocode'
 autocall(GolangCompletion)
 ~~~
 
@@ -31,6 +25,3 @@ After that just open some go file and press:
 ~~~
 
 In INSERT mode for getting hints, The event above happens when you keep control key held and press the period key.
-
-
-
