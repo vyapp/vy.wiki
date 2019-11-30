@@ -27,7 +27,7 @@ When looking up occurrences of strings that contain just '\W' characters it is e
 the cursor over the desire string then press in NORMAL mode:
 
 ~~~
-<Control-backslash>
+<Key-Z>
 ~~~
 
 **Note:** When there is some selected text then fstmt will use the selected text as search pattern. 
@@ -44,7 +44,7 @@ It will open the file then place the cursor at the occurrence line.
 For reloading the ocurrences then you just press:
 
 ~~~
-<Key-backslash>
+<Key-z>
 ~~~
 
 In NORMAL mode. It will list again the previous matches. The fstmt plugin
@@ -62,7 +62,7 @@ For a case insensitive search just press:
 
 
 ~~~
-<Key-bar>
+<Control-z>
 ~~~
 
 in NORMAL mode.

@@ -70,7 +70,7 @@ Switch to NORMAL mode, then place the cursor over a character.
 
 Now, try to press a few times the keycommand:
 
-    <Key-z>
+    <Control-x>
 
 
 ### Delete a line
