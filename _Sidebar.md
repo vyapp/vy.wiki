@@ -53,7 +53,6 @@
 #### [AreaVi Index's](https://github.com/vyapp/vy/wiki/AreaVi-Index's)
 #### [AreaVi Marks](https://github.com/vyapp/vy/wiki/AreaVi-Marks)
 #### [LinePicker Widget](https://github.com/vyapp/vy/wiki/LinePicker-widget)
-#### [Coding Keycommands](https://github.com/vyapp/vy/wiki/Coding-Keycommands)
-#### [Coding Debuggers](https://github.com/vyapp/vy/wiki/Coding-Debuggers)
+#### [Debuggers](https://github.com/vyapp/vy/wiki/Debuggers)
 #### [Contributors](https://github.com/vyapp/vy/wiki/Contributors)
 
