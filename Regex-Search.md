@@ -59,7 +59,7 @@ searches inside these ranges. The matched patterns will be highlighed.
 First, use range selection or block selection or whatever other kind of selection to select some
 region. Press: 
 
-    <Alt-slash>  
+    <Alt-n>  
 
 insert a pattern then:
 
