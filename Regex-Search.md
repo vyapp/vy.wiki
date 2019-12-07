@@ -13,7 +13,7 @@ key-commands while the input text is active. It is named Get mode.
 
 You achieve it by presing the keycommand below after switching to search mode:
 
-    <Alt-bracketright>
+    <Alt-q>
 
 You will notice a msg on the status bar showing the replacement that was set.
 
