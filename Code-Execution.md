@@ -4,9 +4,9 @@ Before dropping python commands to vy it is needed to set where the output shoul
 to use a keycommand. Place the cursor in the AreaVi instance that you want to drop the output of the python commands
 at the line.col then press:
 
-    <Alt-bracketleft> 
+    <Tab> 
 
-in Global mode. It will show on the status bar that the output was redirected to that position.
+in NORMAL mode. It will show on the status bar that the output was redirected to that position.
 
 After redirecting the output, you're done, just press:
 
@@ -33,9 +33,9 @@ for ind in xrange(10): print ind;
 
 Try picking up a different position where to drop python code output by pressing:
 
-    <Alt-bracketleft>
+    <Tab>
 
-in Global mode.
+in NORMAL mode.
 
 You will notice that it is possible to set different places where to drop python code output.
 It is particularly useful in some situations.
@@ -46,9 +46,9 @@ The default sys.stdout object is replaced by a new class that redirects the outp
 to AreaVi instances. It is possible to make output of python code be dropped over multiple AreaVi
 instances by switching the focus to the AreaVi instance then pressing
 
-    <Alt-bracketleft>
+    <Tab>
 
-in Global mode. Once an output target is added then a message at the statusbar
+in NORMAL mode. Once an output target is added then a message at the statusbar
 will show the row and col at where python code output will be dropped.
 
 ### Remove output targets
@@ -56,9 +56,9 @@ will show the row and col at where python code output will be dropped.
 When it is no more needed to have output of python code dropped over a given AreaVi instance then
 switch the focus to the AreaVi instance and press:
 
-    <Alt-braceleft>
+    <Control-Tab>
 
-in Global mode.
+in NORMAL mode.
 
 
 ### Restore the sys.stdout object
@@ -66,7 +66,7 @@ in Global mode.
 When it is needed to have the sys.stdout object restored to its default value, just press:
 
 
-    <Control-Alt-bracketleft>
+    <Alt-Tab>
 
 The command works in Global mode.
 
@@ -83,7 +83,7 @@ using the key command below in Global mode it has the last AreaVi instance that 
 But code that is executed from selected regions of text can have a different AreaVi instance as target to operate on.
 In order to set an AreaVi instance as target, press:
 
-    <Control-Alt-semicolon>
+    <Alt-z>
 
 The msg 'Target set!' would appear on the status bar. Once the target is set then it is possible
 to execute python functions from selected regions of text that operate on the AreaVi instance that was set

@@ -130,7 +130,7 @@ Move the cursor to the end of the line.
 
 Move forward one word.
 
-    <Key-bracketright>
+    <Key-braceleft>
 
 Move backward one word.
 

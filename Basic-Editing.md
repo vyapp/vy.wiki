@@ -147,7 +147,7 @@ The following keycommands are used to fix mistakes of this type.
 After some keycommand is performed you can undo the text changes by pressing in NORMAL mode the 
 keycommand below:
 
-    <Key-comma>
+    <Key-bracketleft>
 
 ### Redo
 
@@ -155,7 +155,7 @@ Consider the situation that you have performed some keycommands then decided to 
 text operations but you notice you just were mistaken when undoing the text operations. What would you do?
 Well, i would press in NORMAL mode the following keycommand below:
 
-    <Key-period>
+    <Key-bracketright>
 
 ### Search forward for ( ) { } [ ] : .
 
@@ -192,7 +192,12 @@ the text between matching pairs of the symbols below:
 Place the cursor on one of the symbols above, considering it is a matching pair, then 
 press:
 
-    <Key-slash>
+    <Key-comma>
+
+**Note:** Use the following keystroke to select the border chars as well.
+
+    <Control-comma>
+
 
 ### Highlight pairs of () [] {}
 

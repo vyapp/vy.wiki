@@ -18,14 +18,12 @@ Place the following code in it:
 
 ~~~python
 
-from vyapp.plugins import ENV
-from vyapp.areavi import AreaVi
+from vyapp.plugins import Command
 import time
 
-def date():
-    AreaVi.ACTIVE.insert('insert', time.strftime("%d/%m/%Y"))
-
-ENV['date'] = date
+@Command()
+def date(area):
+    area.insert('insert', time.strftime("%d/%m/%Y"))
 
 ~~~
 
@@ -35,9 +33,9 @@ Import the plugin from your ~/.vy/vyrc file with:
 import insert_date
 ~~~
 
-Run vy then press the keycommand below in NORMAL mode to drop python code:
+Run vy then press the keycommand below in GLOBAL mode to drop python code:
     
-    <Key-semicolon>
+    <Alt-semicolon>
 
 Move the vy cursor to a position where you would like to insert current date then drop the following statement:
 

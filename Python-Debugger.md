@@ -46,15 +46,15 @@ switch the focus to the tab that has alpha.py then press:
 in Global mode, it will open a vertical areavi instance.  Switch the focus to that areavi instance then 
 make it an output target by pressing: 
 
-    <Alt-bracketleft>  
+    <Tab>  
 
-in Global mode. Switch the focus to the tab that has beta.py opened then press:
+in NORMAL mode. Switch the focus to the tab that has beta.py opened then press:
 
     <Alt-less> 
 
 to create a vertical area to set output target on by pressing:
 
-    <Alt-bracketleft> 
+    <Tab> 
 
 as it was done with the tab having alpha.py.
 

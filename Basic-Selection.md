@@ -17,9 +17,11 @@ If you press the same keystroke then the line will be unselected.
 It is possible to select a word when the cursor is on by pressing in NORMAL mode:
 
 
-    <Key-bracketleft>
+    <Key-period>
 
-That is '['. This is very handy sometimes.
+**Note:** Use the following to select nonspace sequences.
+
+    <Control-period>
 
 ### Select from the cursor position to the end of the line
 

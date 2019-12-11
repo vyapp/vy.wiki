@@ -32,7 +32,7 @@ written to sys.stdout.
 The ibash plugin writes output from bash to sys.stdout. You can
 view the underlying bash process output by pressing:
 
-    <Alt-bracketright>
+    <Alt-q>
 
 
 ### Bash output to an AreaVi instance
@@ -43,9 +43,9 @@ from commands that are sent to the bash interpreter.
 
 First of all, pick up an AreaVi instance that you want to read output from bash commands or processes.
 Once you have decided where to read output from commands, switch the focus to the AreaVi instance
-then press in Global mode:
+then press in NORMAL mode:
 
-    <Alt-bracketleft> 
+    <Tab> 
 
 After setting a set of output targets then it is possible to send
 commands to the bash interpreter and read the commands output.
