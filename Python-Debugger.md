@@ -71,6 +71,15 @@ on PYTHON mode, for such, switch to PYTHON mode by pressing:
 
 In NORMAL mode then.
 
+### Send a PDB command
+
+Just switch to PYTHON mode then press:
+
+    <Key-m>
+
+It will pops an input widget, you type your PDB cmd then it is sent. 
+You can set, remove breakpoints in this way as well.
+
 ### Start a process
 
 Once in PYTHON mode it is possible to start a python process through the debugger by pressing:
@@ -126,15 +135,6 @@ In PYTHON mode it is enough to press:
 
 then it will clear all breakpoints, all the lines will be unshaded.
 
-### Run code step by step
-
-The keycommand:
-
-    <Key-s> 
-
-in PYTHON mode is used to execute code step by step. It sends a '(s)tep' to the debugger.
-it basically executes the current line, stop at the first possible occasion (either in a function that is called or on the next line in the current function).
-
 ### Stop at the next breakpoint
 
 In order to stop at the next breakpoint, press:
@@ -142,23 +142,6 @@ In order to stop at the next breakpoint, press:
     <Key-c> 
 
 in PYTHON mode. It sends a '(c)ontinue' to the debugger process.
-
-### Print a stack trace most recent frame at the bottom
-
-Press the keycommand:
-
-    <Key-w> 
-
-in PYTHON mode. It will send a '(w)here' to the debugger process.
-
-### Execute selected text in the current context
-
-Sometimes it is interesting to execute some statements of the python program that is being debugged
-in some contexts/scope, for such, select the statement text then press:
-
-    <Key-e> 
-
-in PYTHON mode. The statement text will be sent to the debugger process then will be executed.
 
 ### Evaluate selected text in the current context
 
@@ -170,29 +153,11 @@ then press:
 
 in PYTHON mode.
 
-### Inject python code to be executed in the current context
-
-It is very useful to change the state of variables or even redefinie functions in some scopes
-when debugging an application, through this keycommand it is possible to inject python code
-to be executed. For such, press:
-
-    <Key-r> 
-
-in PYTHON mode, it will appear an inputbox where to insert the statement text.
-
-### Inject python code to be evaluated in the current context
-
-In order to inject code to be evaluated in some contexts/scope, press:
-
-    <Key-x> 
-
-in PYTHON mode. It will open an inputbox where to type the expression text to be evaluated.
-
 ### Terminate the process
 
 When the debugging process has finished it is possible to terminate the process by pressing:
 
-    <Key-q> 
+    <Key-Q> 
 
 in PYTHON mode.
 
