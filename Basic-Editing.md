@@ -207,9 +207,9 @@ one of these chars.
 
 ### Comment a block of code
 
-There is a keycommand in ALPHA mode to comment a block of code based on the
+There is a keycommand in EXTRA mode to comment a block of code based on the
 extension of the file being edited. It will add inline comments to the selected region
-of text when the keycommand below is pressed in ALPHA mode:
+of text when the keycommand below is pressed in EXTRA mode:
 
     <Key-e>
 
@@ -218,7 +218,7 @@ I use this keycommand with the keycommand to select lines in NORMAL mode.
 ### Uncomment a block of code
 
 Once a block of code is commented you can uncomment it by selectiong the lines then pressing the
-keycommand below in ALPHA mode:
+keycommand below in EXTRA mode:
 
     <Key-r>
 

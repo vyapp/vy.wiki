@@ -2,9 +2,6 @@ Command plugins don't define a install function the plugin file.
 They implement functions to be executed at runtime, these functtions can perform any kind of tasks that varies
 from changing AreaVi instances mode to connecting to IRC Networks.
 
-### The AreaVi.ACTIVE attribute
-
-
 ### A simple example
 
 Consider the situation that you wanted to implement a plugin that exposed a function to be executed from vy and it

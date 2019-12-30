@@ -19,7 +19,7 @@ Consider opening a file with:
 vy /tmp/tmpfile
 ~~~
 
-Then switch the focus to the AreaVi instance that maps to the file above and in NORMAL mode, press:
+Then switch the focus to the AreaVi instance that maps to the file above and in EXTRA mode, press:
 
     <Key-u>
 
