@@ -36,6 +36,20 @@ a default one in your home dir.
 For knowing more about extra conf for Ycmd just check the project page. You would also
 find documentation in some vim forums.
 
+**Note:**
+
+When you're getting unexpected results with ycmd then you can ask it for debugging results:
+
+   Command: dycm()
+   Description: Ask ycmd to print debug information. It is mostly useful when setting up
+   config for some completion engines.
+
+Would print the debug info on sys.stdout so you can read the info by pressing:
+
+    <Alt-q)>
+
+In GLOBAL mode.
+   
 ### Usage
 
 Just hit:
