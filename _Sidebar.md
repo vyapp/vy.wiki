@@ -27,6 +27,8 @@
 #### [Tern Javascript Completion](https://github.com/vyapp/vy/wiki/Tern-Javascript-Completion)
 #### [Gocode Golang Completion](https://github.com/vyapp/vy/wiki/Gocode-Golang-Completion)
 #### [Python Debugger](https://github.com/vyapp/vy/wiki/Python-Debugger)
+#### [Delve Debugger](https://github.com/vyapp/vy/wiki/Delve-Debugger)
+#### [Nodejs Debugger](https://github.com/vyapp/vy/wiki/Nodejs-Debugger)
 #### [Basic Commands](https://github.com/vyapp/vy/wiki/Basic-Commands)
 #### [Command Search](https://github.com/vyapp/vy/wiki/Command-Search)
 #### [Code Execution](https://github.com/vyapp/vy/wiki/Code-Execution)
