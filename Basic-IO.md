@@ -7,7 +7,7 @@ by pressing:
 
 Then press:
 
-    <Control-d>
+    <Key-C>
 
 It will open a file dialog window in which you can select a file to be edited.
 
