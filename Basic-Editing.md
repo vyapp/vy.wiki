@@ -70,14 +70,14 @@ Switch to NORMAL mode, then place the cursor over a character.
 
 Now, try to press a few times the keycommand:
 
-    <Control-x>
+    <Control-i>
 
 
 ### Delete a line
 
 I use this one a lot. Switch to NORMAL mode then place the cursor at a given line, then press:
 
-    <Key-x>
+    <Key-D>
 
 It will delete the line.
 

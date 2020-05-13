@@ -48,12 +48,12 @@ For reloading the ocurrences then you just press:
 ~~~
 
 In NORMAL mode. It will list again the previous matches. The fstmt plugin
-looks up for .git, .hg and .svn files in the opened file path. If it cant
-found any of these files then it performs the search in the HOME directory
+looks up for .git, .hg and .svn files in the opened file path. If it can't
+find any of these files then it performs the search in the HOME directory
 that can be defined with:
 
 ~~~
-<Key-X>
+<Key-bar>
 ~~~
 
 In NORMAL mode.
