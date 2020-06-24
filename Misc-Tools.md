@@ -21,7 +21,7 @@ vy /tmp/tmpfile
 
 Then switch the focus to the AreaVi instance that maps to the file above and in EXTRA mode, press:
 
-    <Key-u>
+    <Key-ampersand>
 
 It will appear on the statusbar a msg saying the file path was copied to the clipboard.
 Try pasting it somewhere.
