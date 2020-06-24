@@ -107,11 +107,11 @@ insert a regex and it will use the_silver_searcher to perform the search.
 Once the regex is inserted and your return key is pressed it will display
 all occurrences of the pattern in the searched files. You can browse them
 
-Notice that if you wanted to pen a given occurrence in the current AreaVi instance
+Notice that if you wanted to open a given occurrence in the current AreaVi instance
 then you could press:
 
 ~~~
-<Control-d>
+<Key-S>
 ~~~
 
 When in the dialog window that displays the matches.

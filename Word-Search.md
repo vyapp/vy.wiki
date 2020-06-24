@@ -23,22 +23,7 @@ word file
 Whenever you press:
 
 ~~~
-<Alt-p>
+<Key-v>
 ~~~
 
-or 
-
-~~~
-<Alt-o>
-~~~
-
-It would move the cursor through the lines containing all of those words regardless of the order in which
-the appear. That is useful when searching stuff in docs etc.
-
-**Note:** When you press:
-
-~~~
-<Return>
-~~~
-
-It highlighes the first match.
+It will display the previous matches.
